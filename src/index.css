@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+a.active {
+  background: linear-gradient(to right, #2db834, #3fb0c2);
+  color: white;
+  font-weight: bold;
+   /* makes text visible */
+  border-radius: 8px; /* optional, for rounded look */
+  padding: 0.5rem 1rem; /* optional, for spacing */
+}
